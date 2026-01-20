@@ -1,2 +1,3 @@
 # Exam
-Its a python intermediate program. This program asks the user 15 random science questions from 'opendb' website and takes an exam and returns the result like a job outcome
+🧠 AI-Powered Quiz Engine
+A modular, object-oriented Python quiz engine that fetches science questions from the Open Trivia Database (OpenTDB) API. It evaluates user performance, assigns AI engineering roles based on score, and demonstrates clean architecture using inheritance, abstraction, and real-time user interaction.
